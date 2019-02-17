@@ -1,5 +1,8 @@
 LeelaFish is a modified version of the Lc0 engine that gets help from an outside (auxiliary) engine. Leela uses the AuxEngine's PV to boost the Policy of those moves. Otherwise Leela's search runs the same as before, including all position evaluations.
 
+Download latest [release](https://github.com/killerducky/lc0/releases)
+
+`--auxengine-path` is required, `--auxengine-options` is recommended to increase hash size. Defaults for others should be ok.
 
 ```
        --auxengine-path=STRING
