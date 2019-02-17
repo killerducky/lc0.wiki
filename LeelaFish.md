@@ -2,7 +2,10 @@ LeelaFish is a modified version of the Lc0 engine that gets help from an outside
 
 Download latest [release](https://github.com/killerducky/lc0/releases)
 
-`--auxengine-path` is required, `--auxengine-options` is recommended to increase hash size. Defaults for others should be ok. Also please use `--logfile=lc0.log` at first to help debug issues.
+Recommended settings:
+* `--auxengine-path=c:\sf10.exe`
+* `--auxengine-options="Hash value 1024"`
+* `--logfile=lc0.log` (to help debug issues)
 
 ```
        --auxengine-path=STRING
