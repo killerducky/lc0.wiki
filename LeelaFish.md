@@ -1,0 +1,20 @@
+LeelaFish is modified version of the Lc0 engine that gets help from an outside (auxiliary) engine. Leela uses the AuxEngine's PV to boost the Policy of those moves. Otherwise Leela's search runs the same as before, including all position evaluations.
+
+
+```
+       --auxengine-path=STRING
+               Path to auxiliary chess engine.
+               [UCI: AuxEnginePath]
+
+       --auxengine-threshold=1..1000000
+               The auxiliary engine is called when a node reaches this many visits
+               [UCI: AuxEngineThreshold  DEFAULT: 100  MIN: 1  MAX: 1000000]
+
+       --auxengine-depth=1..100
+               Depth for the auxiliary engine to search.
+               [UCI: AuxEngineDepth  DEFAULT: 20  MIN: 1  MAX: 100]
+
+       --auxengine-boost=0.00..1000.00
+               How much to boost Policy, in percentage
+               [UCI: AuxEngineBoost  DEFAULT: 50.00  MIN: 0.00  MAX: 1000.00]
+```
