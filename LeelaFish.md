@@ -17,4 +17,9 @@ LeelaFish is modified version of the Lc0 engine that gets help from an outside (
        --auxengine-boost=0.00..1000.00
                How much to boost Policy, in percentage
                [UCI: AuxEngineBoost  DEFAULT: 50.00  MIN: 0.00  MAX: 1000.00]
+
+       --auxengine-options=STRING
+               Semicolon separated list of UCI options for the auxiliary engine
+               e.g. 'Hash value 1024;Threads value 4'
+               [UCI: AuxEngineOptions]
 ```
