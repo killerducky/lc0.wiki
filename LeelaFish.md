@@ -10,7 +10,7 @@ Recommended settings:
 
 For `--auxengine-options`, I have not tested the impact of giving more/less `Threads`. I mostly tested with 1, and I just verified using more doesn't cause crashes. If you want to increase this, remember lc0 will be running also, so you need to decrease the number of threads you normally give to the AuxEngine. Similar for Hash, remember lc0 will be running and using memory, plus the AuxEngine will use memory. And you'll be running yet another engine as the opponent.
 
-Leelafish will ask AuxEngine what the best move is each node that passes `--auxengine-threshold`. This will be many nodes, not just the root. The faster your GPU, the more nodes will be passed to AuxEngine. Since there are many, each search must be relatively quick. On my machine, the default `--auxengine-depth=20` runs in ~200ms, so AuxEngine can handle around 5 nodes a second. TBD add some dynamic adjustment to balance threshold and depth of search.
+Leelafish will ask AuxEngine what the best move is each node that passes `--auxengine-threshold`. This will be many nodes, not just the root. The faster your GPU, the more nodes will be passed to AuxEngine. Since there are many, each search must be relatively quick. On my machine, `--auxengine-depth=15` runs in ~200ms, so AuxEngine can handle around 5 nodes a second. TBD add some dynamic adjustment to balance threshold and depth of search.
 
 ```
        --auxengine-path=STRING
