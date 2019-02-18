@@ -3,10 +3,9 @@ LeelaFish is a modified version of the Lc0 engine that gets help from an outside
 Download latest [release](https://github.com/killerducky/lc0/releases)
 
 Recommended settings:
-* `--auxengine-path=c:\sf10.exe`
-* `--auxengine-options="Hash value 1024"`
-* `--auxengine-depth=15`  (forgot to change the default, eyeballing says 15 should be better than 20)
-* `--logfile=lc0.log` (to help debug issues)
+* AuxEnginePath `c:\sf10.exe`
+* AuxEngineOptions `Hash=1024;Threads=1`
+* LogFile `leelafish.log` (to help debug issues)
 
 For `--auxengine-options`, I have not tested the impact of giving more/less `Threads`. I mostly tested with 1, and I just verified using more doesn't cause crashes. If you want to increase this, remember lc0 will be running also, so you need to decrease the number of threads you normally give to the AuxEngine. Similar for Hash, remember lc0 will be running and using memory, plus the AuxEngine will use memory. And you'll be running yet another engine as the opponent.
 
@@ -23,7 +22,7 @@ Leelafish will ask AuxEngine what the best move is each node that passes `--auxe
 
        --auxengine-depth=1..100
                Depth for the auxiliary engine to search.
-               [UCI: AuxEngineDepth  DEFAULT: 20  MIN: 1  MAX: 100]
+               [UCI: AuxEngineDepth  DEFAULT: 15  MIN: 1  MAX: 100]
 
        --auxengine-boost=0.00..1000.00
                How much to boost Policy, in percentage
@@ -31,7 +30,7 @@ Leelafish will ask AuxEngine what the best move is each node that passes `--auxe
 
        --auxengine-options=STRING
                Semicolon separated list of UCI options for the auxiliary engine
-               e.g. 'Hash value 1024;Threads value 4'
+               e.g. 'Hash=1024;Threads=1'
                [UCI: AuxEngineOptions]
 ```
 
