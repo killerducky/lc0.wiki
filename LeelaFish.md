@@ -5,6 +5,7 @@ Download latest [release](https://github.com/killerducky/lc0/releases)
 Recommended settings:
 * `--auxengine-path=c:\sf10.exe`
 * `--auxengine-options="Hash value 1024"`
+* `--auxengine-depth=15`  (forgot to change the default, eyeballing says 15 should be better than 20)
 * `--logfile=lc0.log` (to help debug issues)
 
 For `--auxengine-options`, I have not tested the impact of giving more/less `Threads`. I mostly tested with 1, and I just verified using more doesn't cause crashes. If you want to increase this, remember lc0 will be running also, so you need to decrease the number of threads you normally give to the AuxEngine. Similar for Hash, remember lc0 will be running and using memory, plus the AuxEngine will use memory. And you'll be running yet another engine as the opponent.
