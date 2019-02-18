@@ -33,3 +33,28 @@ Leelafish will ask AuxEngine what the best move is each node that passes `--auxe
                e.g. 'Hash value 1024;Threads value 4'
                [UCI: AuxEngineOptions]
 ```
+
+## Debug
+AuxEngine startup:
+
+```
+../../src/mcts/auxengine.cc:68] Stockfish 9 64 by T. Romstad, M. Costalba, J. Kiiski, G. Linscott
+../../src/mcts/auxengine.cc:68] id name Stockfish 9 64
+../../src/mcts/auxengine.cc:68] id author T. Romstad, M. Costalba, J. Kiiski, G. Linscott
+../../src/mcts/auxengine.cc:68]
+../../src/mcts/auxengine.cc:68] option name Debug Log File type string default
+<-snip->
+../../src/mcts/auxengine.cc:68] uciok
+```
+
+Leelafish sends variations `add pv=` to AuxEngine, and gets `bestanswer` back.
+```
+../../src/mcts/auxengine.cc:134] add pv=g1f1 a7c5 a2a3
+../../src/mcts/auxengine.cc:151] bestanswer:e7d6 316
+```
+
+Between moves, Leelafish outputs how many nodes were in the queue waiting to be sent to AuxEngine.
+```
+../../src/mcts/auxengine.cc:177] done waiting. auxengine_queue_ size 140
+```
+
