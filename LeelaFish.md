@@ -30,7 +30,7 @@ Leelafish will ask AuxEngine what the best move is each node that passes `--auxe
 
        --auxengine-options=STRING
                Semicolon separated list of UCI options for the auxiliary engine
-               e.g. 'Hash=1024;Threads=1'
+               e.g. Hash=1024;Threads=1
                [UCI: AuxEngineOptions]
 ```
 
