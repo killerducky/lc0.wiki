@@ -16,6 +16,11 @@ Leelafish will ask AuxEngine what the best move is each node that passes `--auxe
                Path to auxiliary chess engine.
                [UCI: AuxEnginePath]
 
+       --auxengine-options=STRING
+               Semicolon separated list of UCI options for the auxiliary engine
+               e.g. Hash=1024;Threads=1
+               [UCI: AuxEngineOptions]
+
        --auxengine-threshold=1..1000000
                The auxiliary engine is called when a node reaches this many visits
                [UCI: AuxEngineThreshold  DEFAULT: 100  MIN: 1  MAX: 1000000]
@@ -25,13 +30,14 @@ Leelafish will ask AuxEngine what the best move is each node that passes `--auxe
                [UCI: AuxEngineDepth  DEFAULT: 15  MIN: 1  MAX: 100]
 
        --auxengine-boost=0.00..1000.00
-               How much to boost Policy, in percentage
+               How much to add to Policy, in percentage
                [UCI: AuxEngineBoost  DEFAULT: 50.00  MIN: 0.00  MAX: 1000.00]
 
-       --auxengine-options=STRING
-               Semicolon separated list of UCI options for the auxiliary engine
-               e.g. Hash=1024;Threads=1
-               [UCI: AuxEngineOptions]
+       --auxengine-follow-pv-depth=1..20
+               Add this many plies of the auxengine's PV at a time. Higher is faster, but
+               deeper PV moves are less accurate
+               [UCI: AuxEngineFollowPvDepth  DEFAULT: 3  MIN: 1  MAX: 20]
+
 ```
 
 ## Debug
