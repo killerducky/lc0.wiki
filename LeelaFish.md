@@ -30,15 +30,14 @@ Leelafish will ask AuxEngine what the best move is each node that passes `--auxe
                Depth for the auxiliary engine to search.
                [UCI: AuxEngineDepth  DEFAULT: 15  MIN: 1  MAX: 100]
 
-       --auxengine-boost=0.00..1000.00
+       --auxengine-boost=0.00..100.00
                How much to add to Policy, in percentage
-               [UCI: AuxEngineBoost  DEFAULT: 50.00  MIN: 0.00  MAX: 1000.00]
+               [UCI: AuxEngineBoost  DEFAULT: 50.00  MIN: 0.00  MAX: 100.00]
 
        --auxengine-follow-pv-depth=1..20
                Add this many plies of the auxengine's PV at a time. Higher is faster, but
                deeper PV moves are less accurate
-               [UCI: AuxEngineFollowPvDepth  DEFAULT: 3  MIN: 1  MAX: 20]
-
+               [UCI: AuxEngineFollowPvDepth  DEFAULT: 4  MIN: 1  MAX: 20]
 ```
 
 ## Debug
