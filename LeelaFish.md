@@ -13,9 +13,9 @@ For `--auxengine-options`, I have not tested the impact of giving more/less `Thr
 Leelafish will ask AuxEngine what the best move is each node that passes `--auxengine-threshold`. This will be many nodes, not just the root. The faster your GPU, the more nodes will be passed to AuxEngine. Since there are many, each search must be relatively quick. TBD add some dynamic adjustment to balance threshold and depth of search.
 
 ```
-       --auxengine-path=STRING
+       --auxengine-file=STRING
                Path to auxiliary chess engine.
-               [UCI: AuxEnginePath]
+               [UCI: AuxEngineFile]
 
        --auxengine-options=STRING
                Semicolon separated list of UCI options for the auxiliary engine
