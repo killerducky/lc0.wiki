@@ -3,7 +3,7 @@ LeelaFish is a modified version of the Lc0 engine that gets help from an outside
 Download latest [release](https://github.com/killerducky/lc0/releases)
 
 Recommended settings:
-* AuxEnginePath `c:\sf10.exe`
+* AuxEngineFile `c:\sf10.exe`
 * AuxEngineOptions `Hash=1024;Threads=1`
 * VerboseMoveStats `true` (I recommend always using this for any lc0 flavor)
 * LogFile `leelafish.log` (to help debug issues)
