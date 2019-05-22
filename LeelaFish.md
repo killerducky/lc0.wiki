@@ -10,7 +10,7 @@ Recommended settings:
 * VerboseMoveStats `true` (I recommend always using this for any lc0 flavor)
 * LogFile `leelafish.log` (to help debug issues)
 
-Important note: Stockfish 10 official release has a [bug](https://github.com/official-stockfish/Stockfish/commit/4e2bb8fa44fe03a2fdb2d3448ac93986354bf9ae) that Leelafish hits more often than normal. To workaround this: 1) Use a recent dev version (after 2018-12-16) or 2) Set Threads=1 in AuxEngineOptions.
+Important note: Stockfish 10 official release has a [bug](https://github.com/official-stockfish/Stockfish/issues/2047) that Leelafish hits more often than normal. To workaround this: 1) Use a recent dev version (after 2018-12-16) or 2) Set Threads=1 in AuxEngineOptions.
 
 For `--auxengine-options`, I have not tested the impact of giving more/less `Threads`. I mostly tested with 1, and I just verified using more doesn't cause crashes. If you want to increase this, remember lc0 will be running also, so you need to decrease the number of threads you normally give to the AuxEngine. Similar for Hash, remember lc0 will be running and using memory, plus the AuxEngine will use memory. And you'll be running yet another engine as the opponent.
 
